@@ -1,4 +1,3 @@
-
 # Pont MCP : votre pipeline de perf testing exposé à Mistral (Vibe / Le Chat)
 #
 # Architecture câblée (correspond à votre schéma) :
@@ -265,5 +264,10 @@ def run_full_performance_campaign(url: str, transaction: str, users: int = 100,
 
 
 if __name__ == "__main__":
-    # PORT est imposé par les hébergeurs cloud (Render, Railway, Fly.io) ; 8000 en local
-    mcp.run(transport="streamable-http", host="0.0.0.0", port=int(os.getenv("PORT", "8000")))
+    # Deux modes :
+    #  - stdio (local, sans aucun web service) : MCP_TRANSPORT=stdio python perf_mcp_server.py
+    #  - streamable-http (cloud) : transport par défaut, PORT imposé par l'hébergeur (8000 en local)
+    if os.getenv("MCP_TRANSPORT", "streamable-http") == "stdio":
+        mcp.run(transport="stdio")
+    else:
+        mcp.run(transport="streamable-http", host="0.0.0.0", port=int(os.getenv("PORT", "8000")))
