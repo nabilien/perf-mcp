@@ -1,0 +1,151 @@
+nohup: ignoring input
+
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                                                                              │
+│                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+│                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+│                                FastMCP 4.2.6                                 │
+│                            https://gofastmcp.com                             │
+│                                                                              │
+│               🖥  Server:      perf-testing-coordinator, 4.2.6                │
+│               🚀 Deploy free: https://horizon.prefect.io                     │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[12/04/26 14:55:36] INFO     Starting MCP server                transport.py:358
+                             'perf-testing-coordinator' with                    
+                             transport 'streamable-http' on                     
+                             http://0.0.0.0:8000/mcp                            
+INFO:     Started server process [7990]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+[12/04/26 14:58:08] Error calling tool 'run_s1_load_test'                       
+                    ╭─────────── Traceback (most recent call last) ────────────╮
+                    │ /home/codespace/.local/lib/python3.14/site-packages/fast │
+                    │ mcp/server/server.py:1713 in call_tool                   │
+                    │                                                          │
+                    │ /home/codespace/.local/lib/python3.14/site-packages/fast │
+                    │ mcp/tools/base.py:558 in _run                            │
+                    │                                                          │
+                    │                 ... 19 frames hidden ...                 │
+                    │                                                          │
+                    │ /home/codespace/.local/lib/python3.14/site-packages/requ │
+                    │ ests/models.py:439 in prepare                            │
+                    │                                                          │
+                    │    436 │   │                                             │
+                    │    437 │   │   url = cast("_t.UriType", url)             │
+                    │    438 │   │   self.prepare_method(method)               │
+                    │ ❱  439 │   │   self.prepare_url(url, params)             │
+                    │    440 │   │   self.prepare_headers(headers)             │
+                    │    441 │   │   self.prepare_cookies(cookies)             │
+                    │    442 │   │   self.prepare_body(data, files, json)      │
+                    │                                                          │
+                    │ /home/codespace/.local/lib/python3.14/site-packages/requ │
+                    │ ests/models.py:514 in prepare_url                        │
+                    │                                                          │
+                    │    511 │   │   │   raise InvalidURL(*e.args)             │
+                    │    512 │   │                                             │
+                    │    513 │   │   if not scheme:                            │
+                    │ ❱  514 │   │   │   raise MissingSchema(                  │
+                    │    515 │   │   │   │   f"Invalid URL {url!r}: No scheme  │
+                    │    516 │   │   │   │   f"Perhaps you meant https://{url} │
+                    │    517 │   │   │   )                                     │
+                    ╰──────────────────────────────────────────────────────────╯
+                    MissingSchema: Invalid URL                                  
+                    '<URL_DE_TON_LOCUST>/stats/reset': No scheme supplied.      
+                    Perhaps you meant https://<URL_DE_TON_LOCUST>/stats/reset?  
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+[12/04/26 14:59:18] Error calling tool 'run_s1_load_test'                       
+                    ╭─────────── Traceback (most recent call last) ────────────╮
+                    │ /home/codespace/.local/lib/python3.14/site-packages/fast │
+                    │ mcp/server/server.py:1713 in call_tool                   │
+                    │                                                          │
+                    │ /home/codespace/.local/lib/python3.14/site-packages/fast │
+                    │ mcp/tools/base.py:558 in _run                            │
+                    │                                                          │
+                    │                 ... 19 frames hidden ...                 │
+                    │                                                          │
+                    │ /home/codespace/.local/lib/python3.14/site-packages/requ │
+                    │ ests/models.py:439 in prepare                            │
+                    │                                                          │
+                    │    436 │   │                                             │
+                    │    437 │   │   url = cast("_t.UriType", url)             │
+                    │    438 │   │   self.prepare_method(method)               │
+                    │ ❱  439 │   │   self.prepare_url(url, params)             │
+                    │    440 │   │   self.prepare_headers(headers)             │
+                    │    441 │   │   self.prepare_cookies(cookies)             │
+                    │    442 │   │   self.prepare_body(data, files, json)      │
+                    │                                                          │
+                    │ /home/codespace/.local/lib/python3.14/site-packages/requ │
+                    │ ests/models.py:514 in prepare_url                        │
+                    │                                                          │
+                    │    511 │   │   │   raise InvalidURL(*e.args)             │
+                    │    512 │   │                                             │
+                    │    513 │   │   if not scheme:                            │
+                    │ ❱  514 │   │   │   raise MissingSchema(                  │
+                    │    515 │   │   │   │   f"Invalid URL {url!r}: No scheme  │
+                    │    516 │   │   │   │   f"Perhaps you meant https://{url} │
+                    │    517 │   │   │   )                                     │
+                    ╰──────────────────────────────────────────────────────────╯
+                    MissingSchema: Invalid URL                                  
+                    '<URL_DE_TON_LOCUST>/stats/reset': No scheme supplied.      
+                    Perhaps you meant https://<URL_DE_TON_LOCUST>/stats/reset?  
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+[12/04/26 15:00:06] Error calling tool 'run_s1_load_test'                       
+                    ╭─────────── Traceback (most recent call last) ────────────╮
+                    │ /home/codespace/.local/lib/python3.14/site-packages/fast │
+                    │ mcp/server/server.py:1713 in call_tool                   │
+                    │                                                          │
+                    │ /home/codespace/.local/lib/python3.14/site-packages/fast │
+                    │ mcp/tools/base.py:558 in _run                            │
+                    │                                                          │
+                    │                 ... 19 frames hidden ...                 │
+                    │                                                          │
+                    │ /home/codespace/.local/lib/python3.14/site-packages/requ │
+                    │ ests/models.py:439 in prepare                            │
+                    │                                                          │
+                    │    436 │   │                                             │
+                    │    437 │   │   url = cast("_t.UriType", url)             │
+                    │    438 │   │   self.prepare_method(method)               │
+                    │ ❱  439 │   │   self.prepare_url(url, params)             │
+                    │    440 │   │   self.prepare_headers(headers)             │
+                    │    441 │   │   self.prepare_cookies(cookies)             │
+                    │    442 │   │   self.prepare_body(data, files, json)      │
+                    │                                                          │
+                    │ /home/codespace/.local/lib/python3.14/site-packages/requ │
+                    │ ests/models.py:514 in prepare_url                        │
+                    │                                                          │
+                    │    511 │   │   │   raise InvalidURL(*e.args)             │
+                    │    512 │   │                                             │
+                    │    513 │   │   if not scheme:                            │
+                    │ ❱  514 │   │   │   raise MissingSchema(                  │
+                    │    515 │   │   │   │   f"Invalid URL {url!r}: No scheme  │
+                    │    516 │   │   │   │   f"Perhaps you meant https://{url} │
+                    │    517 │   │   │   )                                     │
+                    ╰──────────────────────────────────────────────────────────╯
+                    MissingSchema: Invalid URL                                  
+                    '<URL_DE_TON_LOCUST>/stats/reset': No scheme supplied.      
+                    Perhaps you meant https://<URL_DE_TON_LOCUST>/stats/reset?  
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     20.251.218.14:0 - "POST /mcp HTTP/1.1" 200 OK
