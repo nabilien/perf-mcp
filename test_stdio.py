@@ -13,7 +13,7 @@ async def main():
             "users": 50, "spawn_rate": 10, "duration_minutes": 1})
         print("=== S1 ===")
         print((res.content[0].text if res.content else str(res))[:1200])
-        res2 = await c.call_tool("validate_sla", {"sla_objective_ms": 2000})
+        res2 = await c.call_tool("run_S2_validate_sla", {"sla_objective_ms": 2000})
         print("=== SLA ===")
         print((res2.content[0].text if res2.content else str(res2))[:600])
         res3 = await c.call_tool("analyze_test_results", {"test_type": "S1"})

@@ -1,3 +1,6 @@
 fastmcp
 requests
 locust
+numpy
+sentence-transformers
+faiss-cpu
